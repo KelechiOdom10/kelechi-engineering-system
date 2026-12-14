@@ -25,6 +25,7 @@ Read every reference whose trigger the work touches. Each is short.
 ## Review bar
 
 - A blocker names a realistic failure, a weakened invariant, or a real maintenance trap introduced by the change, verified against the call path.
+- Executable before prose: move repeatable rules into types, lints, or tests first and delete the restated prose; keep repo `AGENTS.md` under 1 KB.
 - Fix the unsafe source boundary instead of suppressing the error it causes.
 - No new debt in changed code. Require nearby legacy cleanup only when it shares the invariant or makes the change safe.
 - Formatter and linter output is not semantic review, unless a check is disabled, bypassed, or misleadingly green.

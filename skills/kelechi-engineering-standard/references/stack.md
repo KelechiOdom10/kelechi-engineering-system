@@ -4,7 +4,7 @@ Defaults for new projects. An existing repository's choices win. Every deviation
 
 | Concern | Default | Fork |
 | --- | --- | --- |
-| Toolchain | Vite+ (`vp`) with pnpm workspaces, TypeScript strict, oxlint, oxfmt | Leave experimental Vite flags off; Vite+ is alpha |
+| Toolchain | Vite+ (`vp`) with pnpm workspaces, TypeScript strict, oxlint (`dmmulroy/anti-slop`, `@shadcn/lint`), oxfmt (2 spaces) | Leave experimental Vite flags off; Vite+ is alpha |
 | App framework | TanStack Start | Astro for content sites with little interactivity |
 | Rendering | Per route: prerender marketing and legal pages, SSR public dynamic pages, `ssr: false` on the authenticated app subtree | Decided per route, not per project |
 | API | Elysia with Eden Treaty for end-to-end types | Hono if the Elysia Workers adapter blocks something (record an ADR) |
@@ -14,6 +14,7 @@ Defaults for new projects. An existing repository's choices win. Every deviation
 | Validation | zod at every edge | none |
 | Server state / forms / routing | TanStack Query, Form, Router | none |
 | UI | Tailwind v4, shadcn / Base UI, an icon set | The project's own design system |
+| IaC | Cloudflare `wrangler` (Workers) | Pulumi (TypeScript) for AWS infra so IaC stays readable and close to SST |
 
 ## Elysia on Workers guardrails
 

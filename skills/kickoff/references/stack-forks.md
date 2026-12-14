@@ -11,13 +11,13 @@ Start from the defaults in `kelechi-engineering-standard` `references/stack.md`.
 - **Vendors.** Each external API: batch ingest or live call, rate limits, and where fixtures are recorded.
 - **Background work.** Cron, queues, or none.
 - **AI.** Only if the product has an AI feature: which decisions the model owns, and the fixed evaluation set (see `ai-features`).
-- **Deploy and domains.** Where it deploys, and preview environments.
+- **Deploy and domains.** Where it deploys, preview environments, and IaC (Workers `wrangler` by default; Pulumi in TypeScript when AWS infra is needed so IaC stays readable).
 
 Check any library or version fact against its current docs before recommending it.
 
 ## Artifacts
 
-- **`AGENTS.md`**, from `../assets/AGENTS.template.md`: what the product is in one paragraph, commands, the dependency rule, boundary rules, and one-line links to `docs/`. It is the file both harnesses read.
+- **`AGENTS.md`**, from `../assets/AGENTS.template.md` (keep under 1 KB): one-line product + commands pointer, only irreducible rules that `check` cannot enforce yet, and an opt-in pointer to `docs/`. Never restate `Makefile`/`package.json` or commit raw research dumps into `docs/`.
 - **`CLAUDE.md`** containing only `@AGENTS.md`, so Claude Code reads the same file.
 - **`docs/adr/NNNN-<slug>.md`** from `../assets/adr.template.md`, one per non-default choice. A default needs no ADR.
 
